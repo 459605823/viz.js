@@ -91,7 +91,7 @@ Set `version` to enable IndexedDB caching.
 const componentManager = new ComponentManager({ExtrudeMap, Line, Billboard});
 
 // Register it to viz
-const viz = new Viz({...}, {componentManager});
+const viz = new Viz({container: el}, {componentManager});
 
 // Draw (async, returns the component instance)
 const map = await componentManager.draw('ExtrudeMap', {
@@ -108,7 +108,7 @@ viz.cameraControl?.fitToBox(map.boundingBox, false);
 
 // Get an existing instance
 const existing = componentManager.getInstance('ExtrudeMap');
-const specific  = componentManager.getInstance('Billboard', 'my-key');
+const specific = componentManager.getInstance('Billboard', 'my-key');
 ```
 
 ---
