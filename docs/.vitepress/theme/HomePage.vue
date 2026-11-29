@@ -15,7 +15,7 @@ import DemoPreview from './DemoPreview.vue';
             Viz<span>.</span>js
           </h1>
           <p class="viz-hero-heading">
-            构建 Web 3D 数据场景
+            助力 Web 3D 开发
           </p>
           <div class="viz-hero-actions">
             <a class="viz-primary" :href="withBase('/guide/quick-start.html')">快速上手 <span aria-hidden="true">↗</span></a>
