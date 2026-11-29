@@ -90,7 +90,6 @@ onBeforeUnmount(() => {
       <span role="status">
         <template v-if="status === 'error'">无法启动 3D 预览，已显示静态截图。</template>
         <template v-else-if="status === 'loading'">正在加载 3D 场景…</template>
-        <template v-else-if="status === 'ready'">拖动旋转 · 滚动或双指缩放</template>
         <template v-else>{{ title }}</template>
       </span>
       <label v-if="control && status === 'ready'" class="viz-preview-control">

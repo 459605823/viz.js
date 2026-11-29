@@ -12,7 +12,7 @@ export function mount(container: HTMLElement, staticPath: string) {
   const points: THREE.Points<THREE.BufferGeometry, THREE.ShaderMaterial>[] = [];
 
   return runDemo(container, viz, async () => {
-    const particle = await components.draw('Particle', {sphere: {radius: 1, count: 2000}});
+    const particle = await components.draw('Particle', {sphere: {radius: 0.8, count: 100}});
     particle.object3D.traverse((object) => {
       if (object instanceof THREE.Points && object.material instanceof THREE.ShaderMaterial)
         points.push(object);

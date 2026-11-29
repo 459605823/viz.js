@@ -15,10 +15,10 @@ export function mount(container: HTMLElement, staticPath: string) {
 
   return runDemo(container, viz, async () => {
     await components.draw('Ripple', {
-      radius: 1.02,
+      radius: 1,
       lonlat: [52, 14],
       color: '#bce478',
-      maxRadius: 0.7,
+      maxRadius: 0.2,
       duration: 1800,
     });
   }, () => {

@@ -26,9 +26,6 @@ import DemoPreview from './DemoPreview.vue';
           </div>
         </div>
         <div class="viz-hero-visual">
-          <div class="viz-hero-visual-heading">
-            <span>地球与飞线</span><span>GeoMesh / Line</span>
-          </div>
           <DemoPreview demo="globe" title="地球与飞线" />
         </div>
       </section>

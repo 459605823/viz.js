@@ -10,8 +10,6 @@
 
 ## TypeScript 源码
 
-运行方法和依赖文件见[运行开发版示例](../guide/run-examples.md)。
-
 <<< ../examples/extrude-map.ts
 
 [查看 ExtrudeMap API](../reference/generated/classes/ExtrudeMap.md)

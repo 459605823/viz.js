@@ -64,7 +64,7 @@ export function mount(container: HTMLElement, staticPath: string, isDark = true)
       .map(feature => components.draw('GeoMesh', {
         geojson: feature.geometry,
         bottomHeight: 1,
-        depth: 0.005,
+        depth: 0.5,
         closeTop: false,
         includeSides: false,
         faceMaterial: face,

@@ -85,7 +85,6 @@ export default defineConfig({
         {text: '指南', items: [
           {text: '快速上手', link: '/guide/quick-start'},
           {text: '核心概念', link: '/guide/concepts'},
-          {text: '运行开发版示例', link: '/guide/run-examples'},
         ]},
       ],
       '/components/': [
