@@ -10,6 +10,7 @@ import {
 import * as THREE from 'three';
 import {getCache} from '../utils';
 import Manager from './base';
+import type Viz from '@/Viz';
 
 type AssetType = 'gltf' | 'texture' | 'json' | 'video' | 'hdr' | 'exr';
 
@@ -73,6 +74,7 @@ export class AssetManager extends Manager {
   };
 
   private dracoLoader = new DRACOLoader();
+  private dracoPath?: string;
 
   private textureStore: THREE.Texture[] = [];
 
@@ -100,13 +102,20 @@ export class AssetManager extends Manager {
   constructor() {
     super();
     THREE.Cache.enabled = true;
-    this.setDracoPath(joinPath(this.staticPath, '/draco/gltf/'));
+    this.dracoLoader.setDecoderPath('/draco/gltf/');
+    this.loaders.gltf.setDRACOLoader(this.dracoLoader);
+  }
+
+  install(viz: Viz) {
+    super.install(viz);
+    if (this.dracoPath === undefined)
+      this.dracoLoader.setDecoderPath(joinPath(this.staticPath, 'draco/gltf/'));
   }
 
   public setDracoPath(dracoPath: string) {
+    this.dracoPath = dracoPath;
     this.dracoLoader.setDecoderPath(dracoPath);
     this.dracoLoader.preload();
-    this.loaders.gltf.setDRACOLoader(this.dracoLoader);
   }
 
   /**

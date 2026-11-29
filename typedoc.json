@@ -1,0 +1,13 @@
+{
+  "$schema": "https://typedoc.org/schema.json",
+  "entryPoints": ["src/index.ts"],
+  "plugin": ["typedoc-plugin-markdown", "typedoc-vitepress-theme"],
+  "out": "docs/reference/generated",
+  "docsRoot": "docs",
+  "entryFileName": "index.md",
+  "readme": "none",
+  "excludePrivate": true,
+  "excludeExternals": true,
+  "externalPattern": ["**/node_modules/**"],
+  "hidePageHeader": true
+}

@@ -4,7 +4,7 @@ import antfu from '@antfu/eslint-config';
 export default antfu(
   {
     type: 'lib',
-    ignores: ['geojson', 'playground'],
+    ignores: ['geojson', 'playground', 'docs/reference/generated', 'docs/public', 'docs/.vitepress/.temp'],
     stylistic: {
       semi: true,
     },
