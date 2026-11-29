@@ -17,9 +17,6 @@ import DemoPreview from './DemoPreview.vue';
           <p class="viz-hero-heading">
             构建 Web 3D 数据场景
           </p>
-          <p class="viz-hero-description">
-            用 TypeScript 搭建场景、加载数据，并组合地图、飞线、粒子和标记。
-          </p>
           <div class="viz-hero-actions">
             <a class="viz-primary" :href="withBase('/guide/quick-start.html')">快速上手 <span aria-hidden="true">↗</span></a>
             <a class="viz-secondary" :href="withBase('/components/')">浏览组件 <span aria-hidden="true">→</span></a>
@@ -32,15 +29,12 @@ import DemoPreview from './DemoPreview.vue';
       <section class="viz-home-index" aria-label="文档目录">
         <a :href="withBase('/guide/concepts.html')">
           <strong>核心概念 <span aria-hidden="true">↗</span></strong>
-          <span>场景、相机、管理器与组件生命周期</span>
         </a>
         <a :href="withBase('/components/')">
           <strong>组件演示 <span aria-hidden="true">↗</span></strong>
-          <span>8 个实时场景与 TypeScript 源码</span>
         </a>
         <a :href="withBase('/reference/')">
           <strong>API 参考 <span aria-hidden="true">↗</span></strong>
-          <span>常用接口、配置类型与方法签名</span>
         </a>
       </section>
     </div>
